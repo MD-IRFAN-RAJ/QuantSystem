@@ -1,0 +1,24 @@
+node_modules
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Secret and key material
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+id_rsa
+id_dsa
+*.envrc
+
+# Local editor/runtime artifacts
+.antigravity/
+*.log
+dist
+coverage
+.vscode
